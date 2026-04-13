@@ -12,8 +12,8 @@ Project built as a solution to the "Article preview component" challenge on Fron
 
 ## 🔗 Links
 
-- Solution URL: 
-- Live Site URL: 
+- Solution URL: https://github.com/johnstone14/Solution-to-the-Article-preview-component-
+- Live Site URL: https://johnstone14.github.io/Solution-to-the-Article-preview-component-/
 
 ---
 
